@@ -1,0 +1,16 @@
+# Environment & secret keys
+.env
+.env.*
+*.key
+*.pem
+*secret*
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local vector index files
+*.faiss
+*.npz
